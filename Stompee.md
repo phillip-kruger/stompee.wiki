@@ -6,11 +6,11 @@
 Stompee allows you to view the log file online. All you need to do is include the stompee jar in your war file. 
 
 In your pom.xml: 
-    `<!-- Stompee -->
+     <!-- Stompee -->
      <dependency>
          <groupId>com.phillipkruger.library</groupId>
          <artifactId>stompee</artifactId>
          <version>1.0-SNAPSHOT</version>
          <scope>runtime</scope>
-     </dependency>`
+     </dependency>
 
