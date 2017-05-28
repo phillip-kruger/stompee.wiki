@@ -1,6 +1,10 @@
- ![](https://github.com/phillip-kruger/stompee/blob/master/src/main/webapp/stompee/logo.png?raw=true)
+# Stompee
+
+![](https://github.com/phillip-kruger/stompee/blob/master/src/main/webapp/stompee/logo.png?raw=true)
 
 > A web log viewer for Jave EE.
+
+***
 
 ## Quick Start
 Stompee allows you to view the log file online. All you need to do is include the stompee jar in your war file. 
