@@ -19,3 +19,6 @@ In your pom.xml:
          <scope>runtime</scope>
      </dependency>
 
+You can then go to the stompee ui :
+http://localhost:8080/<your-application-context>/stompee/
+
