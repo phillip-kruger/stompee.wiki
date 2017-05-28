@@ -20,5 +20,5 @@ In your pom.xml:
      </dependency>
 
 You can then go to the stompee ui :
-> http://localhost:8080/**_your-application-context_**/stompee/
+> http://localhost:8080/your-application-context/stompee/
 
