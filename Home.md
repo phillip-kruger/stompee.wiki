@@ -22,3 +22,6 @@ In your pom.xml:
 You can then go to the stompee ui :
 > http://localhost:8080/your-application-context/stompee/
 
+## Screenshots
+![](https://raw.githubusercontent.com/phillip-kruger/stompee/master/Screenshot1.png)
+![](https://raw.githubusercontent.com/phillip-kruger/stompee/master/Screenshot2.png)
