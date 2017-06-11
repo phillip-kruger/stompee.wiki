@@ -13,10 +13,10 @@ In your pom.xml:
  
      <!-- Stompee -->
      <dependency>
-         <groupId>com.phillipkruger.library</groupId>
-         <artifactId>stompee</artifactId>
-         <version>1.0-SNAPSHOT</version>
-         <scope>runtime</scope>
+            <groupId>com.github.phillip-kruger</groupId>
+            <artifactId>stompee-core</artifactId>
+            <version>1.0</version>
+            <scope>runtime</scope>
      </dependency>
 
 You can then go to the stompee ui :
