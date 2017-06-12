@@ -23,6 +23,11 @@ In your pom.xml:
 You can then go to the stompee ui :
 > http://localhost:8080/your-application-context/stompee/
 
+## Application Servers
+Stompee has been tested using the following application servers:
+
+* [Wildfly 10.0.1](http://wildfly.org/)
+
 ## Screenshots
 ![](https://raw.githubusercontent.com/phillip-kruger/stompee/master/Screenshot1.png)
 ![](https://raw.githubusercontent.com/phillip-kruger/stompee/master/Screenshot2.png)
