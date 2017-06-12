@@ -27,6 +27,7 @@ You can then go to the stompee ui :
 Stompee has been tested using the following application servers:
 
 * [Wildfly 10.0.1](http://wildfly.org/)
+* [Payara 172](http://www.payara.fish/)
 
 ## Screenshots
 ![](https://raw.githubusercontent.com/phillip-kruger/stompee/master/Screenshot1.png)
