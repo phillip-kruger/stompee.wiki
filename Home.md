@@ -18,7 +18,7 @@ In your pom.xml:
      <dependency>
             <groupId>com.github.phillip-kruger</groupId>
             <artifactId>stompee-core</artifactId>
-            <version>1.0</version>
+            <version>1.1</version>
             <scope>runtime</scope>
      </dependency>
 
@@ -34,6 +34,7 @@ Stompee has been tested using the following application servers:
 * [Wildfly 10.0.1](http://wildfly.org/)
 * [Payara 172](http://www.payara.fish/)
 * [Liberty 17.0.0.1](https://developer.ibm.com/assets/wasdev/#asset/runtimes-wlp-javaee7)
+* [TomEE 7.0.3](http://tomee.apache.org/)
 
 ## Screenshots
 ![](https://raw.githubusercontent.com/phillip-kruger/stompee/master/Screenshot1.png)
