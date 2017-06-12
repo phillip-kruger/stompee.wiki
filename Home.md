@@ -23,6 +23,9 @@ In your pom.xml:
 You can then go to the stompee ui :
 > http://localhost:8080/your-application-context/stompee/
 
+## Security
+Stompee does not have it's own security. You should secure the the `/stompee` context withing your own security model.
+
 ## Application Servers
 Stompee has been tested using the following application servers:
 
