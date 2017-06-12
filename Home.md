@@ -8,6 +8,7 @@
 
 ## Quick Start
 Stompee allows you to view the log file online. All you need to do is include the stompee jar in your war file. 
+The stompee-core library is published to [maven central](http://search.maven.org/#search%7Cga%7C1%7Ca%3A%22stompee-core%22)
 
 In your pom.xml:
  
