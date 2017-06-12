@@ -28,6 +28,7 @@ Stompee has been tested using the following application servers:
 
 * [Wildfly 10.0.1](http://wildfly.org/)
 * [Payara 172](http://www.payara.fish/)
+* [Liberty 17.0.0.1](https://developer.ibm.com/assets/wasdev/#asset/runtimes-wlp-javaee7)
 
 ## Screenshots
 ![](https://raw.githubusercontent.com/phillip-kruger/stompee/master/Screenshot1.png)
