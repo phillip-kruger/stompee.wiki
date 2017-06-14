@@ -43,3 +43,5 @@ At this time stompee does not work on Java EE 6. I might add a backport in later
 ## Screenshots
 ![](https://raw.githubusercontent.com/phillip-kruger/stompee/master/Screenshot1.png)
 ![](https://raw.githubusercontent.com/phillip-kruger/stompee/master/Screenshot2.png)
+
+Also read http://www.phillip-kruger.com/2017/06/websockets-example-and-birth-of-stompee.html for a overview
