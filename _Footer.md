@@ -1,1 +1,1 @@
-Build by [Phillip Kruger](http://www.phillip-kruger.com)
+Stompee . stompee@phillip-kruger.com
