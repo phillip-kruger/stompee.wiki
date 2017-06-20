@@ -33,8 +33,9 @@ Stompee has been tested using the following Java EE 7 application servers:
 
 * [Wildfly 10.0.1](http://wildfly.org/)
 * [Payara 172](http://www.payara.fish/)
-* [Liberty 17.0.0.1](https://developer.ibm.com/assets/wasdev/#asset/runtimes-wlp-javaee7)
 * [TomEE 7.0.3](http://tomee.apache.org/)
+* [IBM Liberty 17.0.0.1](https://developer.ibm.com/assets/wasdev/#asset/runtimes-wlp-javaee7)
+* [IBM TWAS V9](http://www-01.ibm.com/support/docview.wss?uid=swg27048319#twas)
 
 ## Screenshots
 ![](https://raw.githubusercontent.com/phillip-kruger/stompee/master/Screenshot1.png)
