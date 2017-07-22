@@ -28,10 +28,8 @@ You can then go to the stompee ui :
 ## Default settings
 You can set the default logger to use, and the level to set when you start the output. You do this by including a file named __stompee.properties__ in __/src/main/resources/__. Example:
 
-`
-logger=com.github.phillipkruger.stompee.example
-level=FINEST
-`
+    logger=com.github.phillipkruger.stompee.example
+    level=FINEST
 
 ## Security
 Stompee does not have it's own security. You should secure the the `/stompee` context within your own security model.
