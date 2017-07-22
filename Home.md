@@ -18,12 +18,18 @@ In your pom.xml:
      <dependency>
             <groupId>com.github.phillip-kruger</groupId>
             <artifactId>stompee-core</artifactId>
-            <version>1.1.1</version>
+            <version>1.1.2</version>
             <scope>runtime</scope>
      </dependency>
 
 You can then go to the stompee ui :
 > http://localhost:8080/your-application-context/stompee/
+
+## Default settings
+You can set the default logger to use, and the level to set when you start the output. You do this by including a file named _stompee.properties_ in _/src/main/resources/_. Example:
+
+`logger=com.github.phillipkruger.stompee.example`
+`level=FINEST`
 
 ## Security
 Stompee does not have it's own security. You should secure the the `/stompee` context within your own security model.
