@@ -47,4 +47,5 @@ Stompee has been tested using the following Java EE 7 application servers:
 ![](https://raw.githubusercontent.com/phillip-kruger/stompee/master/Screenshot1.png)
 ![](https://raw.githubusercontent.com/phillip-kruger/stompee/master/Screenshot2.png)
 
-Also read http://www.phillip-kruger.com/2017/06/websockets-example-and-birth-of-stompee.html for an overview
+## Blog post
+Also read [this blog entry](http://www.phillip-kruger.com/2017/06/websockets-example-and-birth-of-stompee.html) for an overview
