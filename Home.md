@@ -1,11 +1,5 @@
 # Stompee
 
-![](https://raw.githubusercontent.com/phillip-kruger/stompee/master/stompee-core/src/main/webapp/stompee/logo.png)
-
-> A web log viewer for Jave EE.
-> stompee@phillip-kruger.com
-***
-
 ## Quick Start
 Stompee allows you to view the log file online. All you need to do is include the stompee jar in your war file. 
 Stompee is not meant to replace your log file, but rather assist you to easily look at certain parts of the log file online. Stompee can not handle the load of a very busy log file, so make sure to select the correct logger and level.
